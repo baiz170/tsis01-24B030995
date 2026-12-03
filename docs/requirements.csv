@@ -1,1 +1,27 @@
-id,type,parent,text,priority,iteration
+id;type;parent;text;priority;iteration
+FR-01;FR;;Website supports Kazakh Russian and English languages;high;1
+FR-02;FR;;Visitor can switch language on every main page;high;1
+FR-03;FR;;Website displays a personal introduction;high;1
+FR-04;FR;;Website displays education and academic subjects;high;1
+FR-05;FR;;Website displays skills and programming technologies;high;1
+FR-06;FR;;Website displays personal and university projects;high;2
+FR-07;FR;;Website displays activities achievements and future plans;medium;2
+FR-08;FR;;Website provides contact and privacy sections;medium;2
+NFR-01;NFR;;Website is responsive on desktop tablet and mobile;high;1
+NFR-02;NFR;;Website uses HTTPS after deployment;high;2
+NFR-03;NFR;;Website has no horizontal scrolling at 375px width;high;1
+NFR-04;NFR;;All images have meaningful alternative text;medium;2
+NFR-05;NFR;;Website uses readable typography and sufficient contrast;medium;1
+NFR-06;NFR;;Website loads without broken links or missing assets;high;2
+US-01;US;FR-01;As a visitor I want to read the website in my preferred language;high;1
+AC-01;AC;US-01;Given the website is open When I select a language Then the content is displayed in that language;high;1
+US-02;US;FR-02;As a visitor I want to switch languages on every main page;high;1
+AC-02;AC;US-02;Given I am on any main page When I select another language Then the page content changes language;high;1
+US-03;US;FR-03;As a visitor I want to learn about the author;high;1
+AC-03;AC;US-03;Given I open Home When the page loads Then I can see the author's introduction;high;1
+US-04;US;FR-04;As a visitor I want to see the author's education and subjects;medium;1
+AC-04;AC;US-04;Given I open Education When I view the section Then education and academic subjects are presented;medium;1
+US-05;US;FR-06;As a recruiter I want to explore the author's projects;high;2
+AC-05;AC;US-05;Given I open Projects When I view the project cards Then I can see project descriptions and technologies;high;2
+US-06;US;FR-08;As a visitor I want to find professional contact information;medium;2
+AC-06;AC;US-06;Given I open Contact When I view the section Then available professional contact links are displayed;medium;2
