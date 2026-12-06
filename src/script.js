@@ -11,6 +11,7 @@ const translations = {
         navSubjects: "Subjects",
         navSkills: "Skills",
         navProjects: "Projects",
+        navCoursework: "Coursework",
         navActivities: "Activities",
         navFuture: "Future Plans",
         navContact: "Contact",
@@ -32,8 +33,18 @@ const translations = {
 
         aboutEyebrow: "GET TO KNOW ME",
         aboutTitle: "About Me",
+        aboutLead: "A motivated student interested in technology, programming and continuous learning.",
         aboutSubtitle: "A student with an interest in technology",
         aboutText: "My name is Mukhammad Baizakov. I study Informatics and Software Engineering at Kazakhstan-British Technical University (KBTU). I enjoy learning programming, exploring new technologies and developing projects that help me improve my practical skills.",
+        aboutText2: "I am interested in both software development and game development. I like solving problems, experimenting with new tools and turning ideas into working projects.",
+        aboutEducationTitle: "Education",
+        aboutEducationText: "I am currently completing my second year at KBTU, studying Informatics and Software Engineering. I previously studied at Bobek Gymnasium.",
+        aboutExperienceTitle: "Practical Experience",
+        aboutExperienceText: "I completed a Data Science internship at Kazakhtelecom from November 2025 to January 2026, where I gained exposure to practical technical tasks and quality assurance scenarios.",
+        aboutLanguagesTitle: "Languages",
+        aboutLanguagesText: "English — B2. I also communicate in Russian.",
+        aboutFocusTitle: "Current Focus",
+        aboutFocusText: "Improving my Python programming, backend development, databases and problem-solving skills.",
 
         educationEyebrow: "MY BACKGROUND",
         educationTitle: "Education",
@@ -59,38 +70,72 @@ const translations = {
 
         skillsEyebrow: "WHAT I WORK WITH",
         skillsTitle: "Skills & Technologies",
-        skillPython: "Programming",
-        skillCpp: "Programming",
-        skillWeb: "Web development",
-        skillJs: "Web development",
-        skillJava: "Self-study",
-        skillGit: "Version control",
+        skillsDescription: "Technologies and tools I have used in my studies and personal projects.",
+        skillProgrammingTitle: "Programming",
+        skillWebTitle: "Web Development",
+        skillDatabaseTitle: "Databases",
+        skillDatabaseNote: "Currently developing my database skills.",
+        skillToolsTitle: "Tools",
+        skillGameTitle: "Game Development",
+        skillOtherTitle: "Additional Learning",
 
         projectsEyebrow: "THINGS I HAVE BUILT",
-        projectsTitle: "Selected Projects",
+        projectsTitle: "Featured Projects",
+        projectsDescription: "A selection of academic and personal projects I have worked on.",
         projectLabel: "Project",
-        projectUnity: "A racing game project developed in Unity, featuring car control, AI drivers, racing systems and tire management.",
+        projectUnity: "A personal racing game project developed in Unity. Current features include car control, AI drivers, race timing, tire wear and pit stop systems.",
+        tagGameDevelopment: "Game Development",
         statusInProgress: "In progress",
-        projectCampus: "A web application concept that helps students check classroom availability on campus.",
+        projectCampus: "A web application that helps students check classroom availability on campus. Built with React, Vite and Tailwind CSS, with automated tests using Vitest.",
+        projectDemoLink: "Live Demo",
         statusCompleted: "Completed",
 
+        courseworkEyebrow: "MY ACADEMIC WORK",
+        courseworkTitle: "Coursework & Academic Projects",
+        courseworkDescription: "Assignments, practical work and additional courses completed during my studies.",
+        courseworkAssignment: "Programming Assignment",
+        courseworkAcademic: "Academic Project",
+        courseworkCertificates: "Additional Courses",
+        courseworkTaskTracker: "Task Tracker — Assignment 06. A university assignment focused on building a task management application.",
+        courseworkViewRepository: "View Repository",
+        courseworkFootball: "Football Manager — an academic project using Angular and Django, developed as part of university coursework and exam preparation.",
+        courseworkPractice: "Software Engineering Practice",
+        courseworkSoftwareTitle: "Software Engineering Practice",
+        courseworkSoftwareText: "Practical work involving software testing, documentation, version control and code review.",
+        courseworkHuaweiTitle: "Huawei AI Courses",
+        courseworkHuaweiText: "Completed the courses Overview of AI and SEARCH&AI.",
+
         activitiesEyebrow: "BEYOND THE CLASSROOM",
-        activitiesTitle: "Activities & Interests",
+        activitiesTitle: "Activities & Achievements",
+        activitiesDescription: "Experiences and interests that have helped me develop teamwork, discipline and communication skills.",
+        activityLeadership: "School Leadership",
+        activityLeadershipText: "Participated in the school parliament and ran for school president.",
         activitySports: "Team Sports",
-        activitySportsText: "Football, basketball and volleyball.",
-        activityTech: "Technology",
-        activityTechText: "Exploring programming and new technologies.",
-        activityMotorsport: "Motorsport",
-        activityMotorsportText: "Following Formula 1 and racing games.",
+        activitySportsText: "Played football, basketball and volleyball as part of school teams.",
+        activityJudo: "Judo",
+        activityJudoText: "Practised judo for five years, developing discipline and persistence.",
+        activityOlympiads: "Mathematics Olympiads",
+        activityOlympiadsText: "Received prizes in mathematics olympiads.",
 
         futureEyebrow: "WHAT'S NEXT",
         futureTitle: "Future Plans",
-        futureText: "I want to strengthen my programming fundamentals, improve my backend development skills, work on real-world projects and continue growing as a software developer.",
+        futureDescription: "Areas I want to explore and skills I plan to improve.",
+        futureBackendTitle: "Backend Development",
+        futureBackendText: "Strengthen my Python skills and learn to build reliable backend applications.",
+        futureDatabaseTitle: "Databases",
+        futureDatabaseText: "Improve my SQL knowledge and gain more practical experience with PostgreSQL.",
+        futureAlgorithmsTitle: "Algorithms & Problem Solving",
+        futureAlgorithmsText: "Practise data structures, algorithms and coding problems on LeetCode.",
+        futureGameTitle: "Game Development",
+        futureGameText: "Continue developing my Unity racing game and learn more about game systems.",
+        futureEnglishTitle: "English",
+        futureEnglishText: "Improve my English communication skills through regular practice.",
 
         contactEyebrow: "LET'S CONNECT",
         contactTitle: "Have a project or an idea?",
-        contactText: "Feel free to visit my GitHub profile and explore my work.",
-        contactButton: "GitHub Profile",
+        contactText: "Feel free to visit my GitHub profile or contact me by phone.",
+        contactGithub: "GitHub Profile",
+        contactPhone: "Call me",
 
         privacyEyebrow: "YOUR PRIVACY MATTERS",
         privacyTitle: "Privacy",
@@ -112,6 +157,7 @@ const translations = {
         navSubjects: "Предметы",
         navSkills: "Навыки",
         navProjects: "Проекты",
+        navCoursework: "Учебные работы",
         navActivities: "Активности",
         navFuture: "Планы",
         navContact: "Контакты",
@@ -133,8 +179,18 @@ const translations = {
 
         aboutEyebrow: "ДАВАЙТЕ ЗНАКОМИТЬСЯ",
         aboutTitle: "Обо мне",
+        aboutLead: "Студент, заинтересованный в технологиях, программировании и постоянном развитии.",
         aboutSubtitle: "Студент, интересующийся технологиями",
         aboutText: "Меня зовут Мухаммад Байзаков. Я учусь в Казахстанско-Британском техническом университете (КБТУ) по программе «Информатика и программная инженерия». Мне нравится изучать программирование, знакомиться с новыми технологиями и создавать проекты для развития практических навыков.",
+        aboutText2: "Меня интересуют разработка программного обеспечения и создание игр. Мне нравится решать задачи, пробовать новые инструменты и превращать идеи в работающие проекты.",
+        aboutEducationTitle: "Образование",
+        aboutEducationText: "Сейчас я заканчиваю второй курс КБТУ по программе «Информатика и программная инженерия». Ранее я учился в гимназии «Бобек».",
+        aboutExperienceTitle: "Практический опыт",
+        aboutExperienceText: "С ноября 2025 по январь 2026 года я проходил стажировку по Data Science в Казахтелекоме, где познакомился с практическими техническими задачами и сценариями тестирования качества.",
+        aboutLanguagesTitle: "Языки",
+        aboutLanguagesText: "Английский — B2. Также общаюсь на русском языке.",
+        aboutFocusTitle: "Текущий фокус",
+        aboutFocusText: "Развитие навыков Python, backend-разработки, работы с базами данных и решения алгоритмических задач.",
 
         educationEyebrow: "МОЙ ПУТЬ",
         educationTitle: "Образование",
@@ -145,7 +201,7 @@ const translations = {
 
         subjectsEyebrow: "АКАДЕМИЧЕСКАЯ ПОДГОТОВКА",
         subjectsTitle: "Изученные предметы",
-        subjectsDescription: "Дисциплины, которые я изучал во время обучения в KBTU.",
+        subjectsDescription: "Дисциплины, которые я изучал во время обучения в КБТУ.",
         subject1: "Линейная алгебра",
         subject2: "Математический анализ I",
         subject3: "Математический анализ II",
@@ -160,38 +216,72 @@ const translations = {
 
         skillsEyebrow: "ИНСТРУМЕНТЫ И ТЕХНОЛОГИИ",
         skillsTitle: "Навыки и технологии",
-        skillPython: "Программирование",
-        skillCpp: "Программирование",
-        skillWeb: "Веб-разработка",
-        skillJs: "Веб-разработка",
-        skillJava: "Самостоятельное изучение",
-        skillGit: "Контроль версий",
+        skillsDescription: "Технологии и инструменты, с которыми я работал во время учёбы и личных проектов.",
+        skillProgrammingTitle: "Программирование",
+        skillWebTitle: "Веб-разработка",
+        skillDatabaseTitle: "Базы данных",
+        skillDatabaseNote: "Продолжаю развивать навыки работы с базами данных.",
+        skillToolsTitle: "Инструменты",
+        skillGameTitle: "Разработка игр",
+        skillOtherTitle: "Дополнительное обучение",
 
         projectsEyebrow: "МОИ РАБОТЫ",
         projectsTitle: "Избранные проекты",
+        projectsDescription: "Некоторые учебные и личные проекты, над которыми я работал.",
         projectLabel: "Проект",
-        projectUnity: "Гоночная игра на Unity с управлением автомобилями, ИИ-соперниками, гоночными системами и управлением износом шин.",
+        projectUnity: "Личный проект гоночной игры на Unity. Реализованные системы включают управление автомобилем, ИИ-соперников, хронометраж гонки, износ шин и пит-стопы.",
+        tagGameDevelopment: "Разработка игр",
         statusInProgress: "В разработке",
-        projectCampus: "Концепция веб-приложения, которое помогает студентам проверять доступность аудиторий в кампусе.",
+        projectCampus: "Веб-приложение, помогающее студентам проверять доступность аудиторий в кампусе. Создано с использованием React, Vite и Tailwind CSS; автоматические тесты написаны с Vitest.",
+        projectDemoLink: "Демо",
         statusCompleted: "Завершён",
 
+        courseworkEyebrow: "МОЯ УЧЕБНАЯ РАБОТА",
+        courseworkTitle: "Учебные работы и проекты",
+        courseworkDescription: "Задания, практические работы и дополнительные курсы, выполненные во время обучения.",
+        courseworkAssignment: "Программирование",
+        courseworkAcademic: "Учебный проект",
+        courseworkCertificates: "Дополнительные курсы",
+        courseworkTaskTracker: "Task Tracker — Assignment 06. Университетское задание, посвящённое созданию приложения для управления задачами.",
+        courseworkViewRepository: "Открыть репозиторий",
+        courseworkFootball: "Football Manager — учебный проект с использованием Angular и Django, выполненный в рамках университетской работы и подготовки к экзамену.",
+        courseworkPractice: "Практика по программной инженерии",
+        courseworkSoftwareTitle: "Практика по программной инженерии",
+        courseworkSoftwareText: "Практическая работа с тестированием программного обеспечения, документацией, контролем версий и проверкой кода.",
+        courseworkHuaweiTitle: "Курсы Huawei по AI",
+        courseworkHuaweiText: "Пройдены курсы Overview of AI и SEARCH&AI.",
+
         activitiesEyebrow: "ЗА ПРЕДЕЛАМИ УЧЁБЫ",
-        activitiesTitle: "Активности и интересы",
+        activitiesTitle: "Активности и достижения",
+        activitiesDescription: "Опыт и интересы, которые помогли мне развить навыки командной работы, дисциплину и общение.",
+        activityLeadership: "Школьное самоуправление",
+        activityLeadershipText: "Участвовал в школьном парламенте и выдвигал свою кандидатуру на пост президента школы.",
         activitySports: "Командный спорт",
-        activitySportsText: "Футбол, баскетбол и волейбол.",
-        activityTech: "Технологии",
-        activityTechText: "Изучение программирования и новых технологий.",
-        activityMotorsport: "Автоспорт",
-        activityMotorsportText: "Интерес к Формуле-1 и гоночным играм.",
+        activitySportsText: "Играл в футбол, баскетбол и волейбол в школьных командах.",
+        activityJudo: "Дзюдо",
+        activityJudoText: "Занимался дзюдо пять лет, развивая дисциплину и настойчивость.",
+        activityOlympiads: "Математические олимпиады",
+        activityOlympiadsText: "Занимал призовые места на математических олимпиадах.",
 
         futureEyebrow: "МОИ ЦЕЛИ",
         futureTitle: "Планы на будущее",
-        futureText: "Я хочу укрепить основы программирования, улучшить навыки backend-разработки, работать над реальными проектами и продолжать развиваться как разработчик программного обеспечения.",
+        futureDescription: "Направления, которые я хочу изучать, и навыки, которые планирую улучшать.",
+        futureBackendTitle: "Backend-разработка",
+        futureBackendText: "Укрепить знания Python и научиться создавать надёжные backend-приложения.",
+        futureDatabaseTitle: "Базы данных",
+        futureDatabaseText: "Улучшить знания SQL и получить больше практического опыта работы с PostgreSQL.",
+        futureAlgorithmsTitle: "Алгоритмы и решение задач",
+        futureAlgorithmsText: "Практиковаться в структурах данных, алгоритмах и решении задач на LeetCode.",
+        futureGameTitle: "Разработка игр",
+        futureGameText: "Продолжить разработку гоночной игры на Unity и изучать игровые системы.",
+        futureEnglishTitle: "Английский язык",
+        futureEnglishText: "Улучшать навыки общения на английском языке с помощью регулярной практики.",
 
         contactEyebrow: "БУДЕМ НА СВЯЗИ",
         contactTitle: "Есть проект или идея?",
-        contactText: "Посетите мой профиль GitHub, чтобы посмотреть мои работы.",
-        contactButton: "Профиль GitHub",
+        contactText: "Посетите мой профиль GitHub или свяжитесь со мной по телефону.",
+        contactGithub: "Профиль GitHub",
+        contactPhone: "Позвонить",
 
         privacyEyebrow: "ВАША КОНФИДЕНЦИАЛЬНОСТЬ ВАЖНА",
         privacyTitle: "Конфиденциальность",
@@ -213,7 +303,8 @@ const translations = {
         navSubjects: "Пәндер",
         navSkills: "Дағдылар",
         navProjects: "Жобалар",
-        navActivities: "Қызығушылықтар",
+        navCoursework: "Оқу жұмыстары",
+        navActivities: "Белсенділік",
         navFuture: "Жоспарлар",
         navContact: "Байланыс",
 
@@ -234,8 +325,18 @@ const translations = {
 
         aboutEyebrow: "МЕНІМЕН ТАНЫСЫҢЫЗ",
         aboutTitle: "Мен туралы",
+        aboutLead: "Технологияға, бағдарламалауға және үздіксіз дамуға қызығатын студент.",
         aboutSubtitle: "Технологияларға қызығатын студент",
         aboutText: "Менің атым Мұхаммад Байзаков. Мен Қазақстан-Британ техникалық университетінде (ҚБТУ) «Информатика және бағдарламалық инженерия» бағдарламасы бойынша оқимын. Бағдарламалауды үйренуді, жаңа технологияларды зерттеуді және тәжірибелік дағдыларымды дамытуға көмектесетін жобалар жасауды ұнатамын.",
+        aboutText2: "Мені бағдарламалық жасақтама әзірлеу және ойын жасау қызықтырады. Мәселелерді шешуді, жаңа құралдарды сынауды және идеяларды жұмыс істейтін жобаларға айналдыруды ұнатамын.",
+        aboutEducationTitle: "Білім",
+        aboutEducationText: "Қазір ҚБТУ-да «Информатика және бағдарламалық инженерия» бағдарламасы бойынша екінші курсты аяқтап жатырмын. Бұған дейін «Бөбек» гимназиясында оқыдым.",
+        aboutExperienceTitle: "Практикалық тәжірибе",
+        aboutExperienceText: "2025 жылдың қарашасы мен 2026 жылдың қаңтары аралығында «Қазақтелекомда» Data Science бағыты бойынша тағылымдамадан өттім. Практикалық техникалық тапсырмалармен және сапаны тексеру сценарийлерімен таныстым.",
+        aboutLanguagesTitle: "Тілдер",
+        aboutLanguagesText: "Ағылшын тілі — B2. Сонымен қатар орыс тілінде сөйлесемін.",
+        aboutFocusTitle: "Қазіргі мақсаттар",
+        aboutFocusText: "Python, backend әзірлеу, деректер базасы және алгоритмдік есептерді шешу дағдыларын дамыту.",
 
         educationEyebrow: "МЕНІҢ ЖОЛЫМ",
         educationTitle: "Білім",
@@ -261,38 +362,72 @@ const translations = {
 
         skillsEyebrow: "ҚОЛДАНАТЫН ТЕХНОЛОГИЯЛАР",
         skillsTitle: "Дағдылар мен технологиялар",
-        skillPython: "Бағдарламалау",
-        skillCpp: "Бағдарламалау",
-        skillWeb: "Веб әзірлеу",
-        skillJs: "Веб әзірлеу",
-        skillJava: "Өз бетімен оқу",
-        skillGit: "Нұсқаларды басқару",
+        skillsDescription: "Оқу барысында және жеке жобаларымда қолданған технологиялар мен құралдар.",
+        skillProgrammingTitle: "Бағдарламалау",
+        skillWebTitle: "Веб-әзірлеу",
+        skillDatabaseTitle: "Деректер базасы",
+        skillDatabaseNote: "Деректер базасымен жұмыс істеу дағдыларымды дамытып жүрмін.",
+        skillToolsTitle: "Құралдар",
+        skillGameTitle: "Ойын әзірлеу",
+        skillOtherTitle: "Қосымша оқу",
 
         projectsEyebrow: "МЕНІҢ ЖҰМЫСТАРЫМ",
         projectsTitle: "Таңдаулы жобалар",
+        projectsDescription: "Мен жұмыс істеген жеке және оқу жобаларының кейбірі.",
         projectLabel: "Жоба",
-        projectUnity: "Unity платформасында жасалып жатқан жарыс ойыны. Жобаға көлік басқару, жасанды интеллект қарсыластары, жарыс жүйелері және шиналардың тозуын басқару кіреді.",
+        projectUnity: "Unity платформасында жасалып жатқан жеке жарыс ойыны. Қазіргі мүмкіндіктеріне көлікті басқару, AI қарсыластары, жарыс уақытын есептеу, шиналардың тозуы және пит-стоп жүйелері кіреді.",
+        tagGameDevelopment: "Ойын әзірлеу",
         statusInProgress: "Жасалу үстінде",
-        projectCampus: "Студенттерге кампустағы аудиториялардың бос екенін тексеруге көмектесетін веб-қосымша тұжырымдамасы.",
+        projectCampus: "Студенттерге кампустағы аудиториялардың бос екенін тексеруге көмектесетін веб-қосымша. React, Vite және Tailwind CSS арқылы жасалған, Vitest көмегімен автоматты тесттер жазылған.",
+        projectDemoLink: "Демо нұсқасы",
         statusCompleted: "Аяқталды",
 
+        courseworkEyebrow: "ОҚУ ЖҰМЫСТАРЫМ",
+        courseworkTitle: "Оқу жұмыстары мен жобалар",
+        courseworkDescription: "Оқу барысында орындалған тапсырмалар, практикалық жұмыстар және қосымша курстар.",
+        courseworkAssignment: "Бағдарламалау тапсырмасы",
+        courseworkAcademic: "Оқу жобасы",
+        courseworkCertificates: "Қосымша курстар",
+        courseworkTaskTracker: "Task Tracker — Assignment 06. Тапсырмаларды басқаруға арналған қосымша жасау бойынша университеттік жұмыс.",
+        courseworkViewRepository: "Репозиторийді көру",
+        courseworkFootball: "Football Manager — Angular және Django технологияларын қолданған оқу жобасы. Университет тапсырмасы және емтиханға дайындық аясында орындалды.",
+        courseworkPractice: "Бағдарламалық инженерия практикасы",
+        courseworkSoftwareTitle: "Бағдарламалық инженерия практикасы",
+        courseworkSoftwareText: "Бағдарламалық жасақтаманы тестілеу, құжаттама, нұсқаларды басқару және кодты тексеру бойынша практикалық жұмыстар.",
+        courseworkHuaweiTitle: "Huawei AI курстары",
+        courseworkHuaweiText: "Overview of AI және SEARCH&AI курстарын аяқтадым.",
+
         activitiesEyebrow: "ОҚУДАН ТЫС",
-        activitiesTitle: "Қызығушылықтар мен белсенділік",
+        activitiesTitle: "Белсенділік пен жетістіктер",
+        activitiesDescription: "Командада жұмыс істеу, тәртіп және қарым-қатынас дағдыларымды дамытуға көмектескен тәжірибелер мен қызығушылықтар.",
+        activityLeadership: "Мектептегі көшбасшылық",
+        activityLeadershipText: "Мектеп парламентіне қатыстым және мектеп президенттігіне өз кандидатурамды ұсындым.",
         activitySports: "Командалық спорт",
-        activitySportsText: "Футбол, баскетбол және волейбол.",
-        activityTech: "Технологиялар",
-        activityTechText: "Бағдарламалау мен жаңа технологияларды зерттеу.",
-        activityMotorsport: "Автоспорт",
-        activityMotorsportText: "Формула-1 және жарыс ойындарына қызығушылық.",
+        activitySportsText: "Мектеп командаларында футбол, баскетбол және волейбол ойнадым.",
+        activityJudo: "Дзюдо",
+        activityJudoText: "Бес жыл бойы дзюдомен айналысып, тәртіп пен табандылықты дамыттым.",
+        activityOlympiads: "Математика олимпиадалары",
+        activityOlympiadsText: "Математика олимпиадаларында жүлделі орындарға ие болдым.",
 
         futureEyebrow: "КЕЛЕСІ МАҚСАТТАР",
         futureTitle: "Болашақ жоспарлар",
-        futureText: "Мен бағдарламалау негіздерін нығайтқым, backend әзірлеу дағдыларымды жақсартқым, нақты жобалармен жұмыс істегім және бағдарламалық жасақтама әзірлеушісі ретінде дамуды жалғастырғым келеді.",
+        futureDescription: "Үйренгім келетін бағыттар мен дамытуды жоспарлаған дағдылар.",
+        futureBackendTitle: "Backend әзірлеу",
+        futureBackendText: "Python білімімді нығайтып, сенімді backend қосымшаларын жасауды үйрену.",
+        futureDatabaseTitle: "Деректер базасы",
+        futureDatabaseText: "SQL білімімді жетілдіріп, PostgreSQL бойынша тәжірибе жинау.",
+        futureAlgorithmsTitle: "Алгоритмдер және есептер шығару",
+        futureAlgorithmsText: "Деректер құрылымдары мен алгоритмдерді үйреніп, LeetCode платформасында есептер шығару.",
+        futureGameTitle: "Ойын әзірлеу",
+        futureGameText: "Unity жарыс ойынын дамытуды жалғастырып, ойын жүйелерін тереңірек зерттеу.",
+        futureEnglishTitle: "Ағылшын тілі",
+        futureEnglishText: "Үнемі тәжірибе жасау арқылы ағылшын тілінде қарым-қатынас дағдыларын жақсарту.",
 
         contactEyebrow: "БАЙЛАНЫСТА БОЛАЙЫҚ",
         contactTitle: "Жобаңыз немесе идеяңыз бар ма?",
-        contactText: "Жұмыстарымды көру үшін GitHub профиліме кіріңіз.",
-        contactButton: "GitHub профилі",
+        contactText: "GitHub профиліме кіріңіз немесе телефон арқылы хабарласыңыз.",
+        contactGithub: "GitHub профилі",
+        contactPhone: "Қоңырау шалу",
 
         privacyEyebrow: "СІЗДІҢ ҚҰПИЯЛЫЛЫҒЫҢЫЗ МАҢЫЗДЫ",
         privacyTitle: "Құпиялылық",
@@ -304,7 +439,7 @@ const translations = {
     }
 };
 
-/* ---------- Browser feature detection ---------- */
+
 const supportsMatchMedia = typeof window.matchMedia === "function";
 const supportsIntersectionObserver = "IntersectionObserver" in window;
 
@@ -313,7 +448,6 @@ function prefersReducedMotion() {
         window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
 
-/* ---------- Language switching ---------- */
 const STORAGE_KEY = "portfolio-language";
 const languageButtons = document.querySelectorAll(".lang-btn");
 
@@ -339,11 +473,10 @@ function setLanguage(language) {
                 kk: "Мұхаммад Байзаков"
             };
 
-            const name = names[language];
             const nameElement = document.createElement("span");
+            nameElement.textContent = names[language];
 
-            nameElement.textContent = name;
-            element.textContent = value.replace(name, "").trim() + " ";
+            element.textContent = value.replace(names[language], "").trim() + " ";
             element.appendChild(nameElement);
         } else {
             element.textContent = value;
@@ -370,7 +503,7 @@ function setLanguage(language) {
     try {
         localStorage.setItem(STORAGE_KEY, language);
     } catch (error) {
-        // Language switching remains available if storage is disabled.
+
     }
 }
 
@@ -391,7 +524,7 @@ function getSavedLanguage() {
 
 setLanguage(getSavedLanguage());
 
-/* ---------- Mobile menu ---------- */
+
 const menuToggle = document.getElementById("menu-toggle");
 const nav = document.getElementById("nav");
 
@@ -431,14 +564,18 @@ if (menuToggle && nav) {
 }
 
 if (supportsMatchMedia) {
-    window.matchMedia("(min-width: 1121px)").addEventListener("change", event => {
-        if (event.matches) {
-            setMenu(false);
-        }
-    });
+    const desktopQuery = window.matchMedia("(min-width: 1121px)");
+
+    if (typeof desktopQuery.addEventListener === "function") {
+        desktopQuery.addEventListener("change", event => {
+            if (event.matches) {
+                setMenu(false);
+            }
+        });
+    }
 }
 
-/* ---------- Active navigation link ---------- */
+
 const navLinks = nav ? nav.querySelectorAll("a") : [];
 const sections = document.querySelectorAll("main section[id]");
 
@@ -467,7 +604,7 @@ if (supportsIntersectionObserver && sections.length > 0) {
     });
 }
 
-/* ---------- Scroll reveal ---------- */
+
 const revealItems = document.querySelectorAll("[data-reveal]");
 
 if (supportsIntersectionObserver && !prefersReducedMotion()) {
@@ -493,7 +630,7 @@ if (supportsIntersectionObserver && !prefersReducedMotion()) {
     });
 }
 
-/* ---------- Header state and scroll progress ---------- */
+
 const siteHeader = document.getElementById("header");
 const progressBar = document.getElementById("progress");
 
@@ -520,10 +657,10 @@ window.addEventListener("scroll", onScroll, {
 
 onScroll();
 
-/* ---------- Card spotlight ---------- */
+
 if (!prefersReducedMotion()) {
     const cards = document.querySelectorAll(
-        ".panel, .timeline-card, .subject-card, .skill-card, .project-card, .activity-card"
+        ".panel, .timeline-card, .subject-card, .skill-card, .project-card, .activity-card, .coursework-card, .future-card, .about-detail-card"
     );
 
     cards.forEach(card => {
