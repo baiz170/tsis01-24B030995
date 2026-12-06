@@ -1,2 +1,14 @@
-Repository: https://github.com/
-Vibe platform project: https://
+GitHub repository:
+https://github.com/baiz170/tsis01-24B030995
+
+Live website:
+https://baizakov-portfolio.rf.gd
+
+Vibe coding platform:
+ChatGPT
+
+Development environment:
+Visual Studio Code
+
+Local testing:
+Python HTTP server

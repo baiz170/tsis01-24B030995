@@ -41,7 +41,6 @@ The following information may be displayed:
 ### Private information
 
 The following information must remain private:
-- Personal phone number.
 - Home address and precise location.
 - Student identification number.
 - Passwords and authentication tokens.
@@ -83,14 +82,12 @@ The following rules apply:
 
 ## 5. Contact method
 
-The initial version of the website will use the student's public GitHub profile as the primary contact method.
+The website provides the student's public GitHub profile and a phone contact link as contact methods. The phone number is intentionally published with the student's approval.
 
 GitHub profile:
 https://github.com/baiz170
 
-A professional email address may be added later if the student decides to make it publicly available.
-
-The website will not display a personal phone number or home address.
+The website does not publish the student's home address or precise location.
 
 ## 6. Privacy statement
 

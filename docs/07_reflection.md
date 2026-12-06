@@ -10,7 +10,7 @@ The website was developed using standard HTML, CSS, and JavaScript. I organized 
 
 During development, I improved the content and design several times. I checked the structure of the website, corrected styling issues, and reviewed JavaScript functionality. After completing the main improvements, I uploaded the website to InfinityFree and published the source code on GitHub.
 
-The final portfolio is available at http://baizakov-portfolio.rf.gd, and the source code is available in my GitHub repository.
+The final portfolio is available at https://baizakov-portfolio.rf.gd, and the source code is available in my GitHub repository.
 
 ## What I verified
 
@@ -24,7 +24,7 @@ The final portfolio version was marked with the `v1.0` Git tag. I verified that 
 
 The portfolio is a static website. It does not have a backend, database, user accounts, or a content management system. Updating information requires editing the source files and uploading the changes again.
 
-The website is hosted on a free shared hosting platform, so it may have limitations related to storage, bandwidth, and performance. HTTPS availability also needs to be checked separately.
+The website is hosted on a free shared hosting platform, so it may have limitations related to storage, bandwidth, and performance. I confirmed that the public HTTPS address opens successfully in Safari.
 
 Some parts of the website could receive more testing, especially on different mobile devices and browsers. The project can also benefit from additional accessibility checks and further optimization.
 

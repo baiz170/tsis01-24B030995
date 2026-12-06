@@ -6,17 +6,17 @@
 - Hosting type: Free shared web hosting
 - Deployment method: Manual upload of website files
 - Website technology: HTML, CSS and JavaScript
-- HTTPS: The public website is currently available at `http://baizakov-portfolio.rf.gd`. HTTPS availability must be verified separately.
+- HTTPS: The public website is currently available at `https://baizakov-portfolio.rf.gd`. The public HTTPS address was confirmed to open successfully in Safari.
 
 ## Public URL
 
-http://baizakov-portfolio.rf.gd
+https://baizakov-portfolio.rf.gd
 
 ## Release tag
 
 - Version: `v1.0`
 - Git tag message: `TSIS 01 final release`
-- Release commit: `e9313d9`
+- Release commit: To be finalized after all submission files are committed.
 - GitHub repository: https://github.com/baiz170/tsis01-24B030995
 
 ## Launch date
@@ -54,4 +54,4 @@ Only checks actually performed should be marked as passed.
 - Free shared hosting may have storage, bandwidth and performance limitations.
 - The website is a static frontend and does not require a backend or database.
 - Deployment is performed manually by uploading website files.
-- HTTPS availability and hosting restrictions should be checked in the hosting control panel.
+- The public HTTPS address was confirmed to open successfully in Safari. Hosting restrictions may still apply because the website uses free shared hosting.

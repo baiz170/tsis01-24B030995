@@ -2,7 +2,7 @@
 
 ## 1. Testing Strategy
 
-The portfolio website was tested manually in Safari on macOS using a local Python HTTP server.
+The portfolio website was tested manually in Safari on macOS using a local Python HTTP server and the deployed website.
 
 Testing covered:
 - Homepage content and personal introduction.
@@ -12,6 +12,7 @@ Testing covered:
 - GitHub profile link.
 - Responsive layout at a 375px viewport width.
 - Language preference persistence after page reload.
+- Availability of the deployed website through HTTPS.
 
 An additional independent usability test with another person is still pending.
 
@@ -20,8 +21,10 @@ An additional independent usability test with another person is still pending.
 - Operating System: macOS
 - Browser: Safari
 - Local server: Python HTTP Server
-- Website URL: http://localhost:8000/src/
+- Local website URL: http://localhost:8000/src/
+- Deployed website URL: https://baizakov-portfolio.rf.gd
 - Technologies: HTML, CSS and JavaScript
+- Hosting: InfinityFree
 
 ## 3. Testing Results
 
@@ -38,6 +41,7 @@ The verified functionality includes:
 - Navigation and page scrolling work.
 - The GitHub profile link opens successfully.
 - The mobile layout works at a 375px viewport width.
+- The deployed website opens in Safari using HTTPS.
 
 T12, the independent usability test, has not yet been performed and remains pending.
 
@@ -47,20 +51,19 @@ The website does not require user registration or collect passwords.
 
 The following measures were considered:
 - No passwords, API keys or private credentials are included in the source code.
-- Personal contact information is not published.
-- The public GitHub profile is used as the primary contact method.
+- Only contact information approved for public display is published.
+- The public GitHub profile is provided as a contact method.
 - Only appropriate public educational and project information is displayed.
 - The website does not intentionally collect sensitive user data.
 - Translated text is inserted using safe DOM text operations rather than HTML string insertion.
 
 ## 5. Known Limitations
 
-- The website has been tested locally but deployment is pending.
-- HTTPS verification on the hosted website has not yet been performed.
 - Cross-browser testing has not been completed.
 - Independent usability testing with another person is pending.
 - Responsive testing has been confirmed at 375px, but additional viewport sizes have not been fully verified.
+- The website is static and does not include a backend, database or authentication system.
 
 ## 6. Conclusion
 
-Manual testing confirmed that the main website functionality works in Safari on macOS. All performed test cases passed. Further testing is required before final submission, especially independent usability testing, additional responsive checks and verification of the deployed HTTPS version.
+Manual testing confirmed that the main website functionality works in Safari on macOS. The deployed website also opens in Safari using HTTPS. All performed test cases passed. Further testing is required, especially independent usability testing, additional responsive checks and cross-browser verification.

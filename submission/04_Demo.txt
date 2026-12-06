@@ -1,4 +1,21 @@
-URL: https://
-Commit: v1.0
-Test credentials: see submission form / not required
+Public website:
+https://baizakov-portfolio.rf.gd
+
+GitHub repository:
+https://github.com/baiz170/tsis01-24B030995
+
+Release tag:
+v1.0
+
+Final commit:
+v1.0 (final release tag)
+
+Test credentials:
+Not required. The website does not have authentication.
+
 Known limitations:
+- Static frontend; no backend or database.
+- No user authentication.
+- Cross-browser testing is incomplete.
+- Independent usability testing is pending.
+- Content updates require editing and redeploying the website.

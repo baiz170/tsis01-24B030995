@@ -49,11 +49,11 @@ AI-generated content may contain incorrect assumptions or suggestions that do no
 
 The student remained responsible for:
 - Reviewing generated code before using it.
-- Checking that the existing website features were preserved.
+- Checking that the existing website features and approved public contact information were preserved.
 - Running the website locally.
 - Performing manual tests.
 - Updating documentation to reflect actual results.
-- Avoiding fabricated test results and personal information.
+- Avoiding fabricated test results and protecting private personal information.
 
 ## 5. Conclusion
 

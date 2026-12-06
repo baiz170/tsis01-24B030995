@@ -60,7 +60,7 @@ The source code and website layout were reviewed during development. Browser dev
 The portfolio website was uploaded to InfinityFree and made publicly accessible. The source code was pushed to GitHub. The initial release was marked with the annotated Git tag `v1.0`.
 
 **Evidence:**
-- Public website: http://baizakov-portfolio.rf.gd
+- Public website: https://baizakov-portfolio.rf.gd
 - GitHub repository: https://github.com/baiz170/tsis01-24B030995
 - Git release tag: `v1.0`
 - Deployment documentation: `docs/06_deployment.md`

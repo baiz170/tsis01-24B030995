@@ -1,27 +1,27 @@
 # Software Design
 
-## 1. Design concept
+## 1. Design Concept
 
 The website is a modern personal portfolio for Mukhammad Baizakov.
 
 The main design goals are:
-- Clean and minimal visual style.
+- Clean and modern visual style.
 - Easy navigation.
 - Responsive layout for desktop, tablet and mobile devices.
-- Consistent design across all pages and languages.
+- Consistent design across all supported languages.
 - Clear presentation of education, skills and projects.
 
-### Visual style
+### Visual Style
 
-- Background: white or light grey.
-- Main text: dark grey or black.
-- Accent color: blue.
-- Typography: modern sans-serif font.
-- Layout: centered content with sufficient spacing.
-- Cards: rounded corners and subtle borders.
-- Buttons: simple design with clear hover states.
+- Background: dark navy.
+- Main text: white and light grey.
+- Accent colors: cyan and blue.
+- Typography: modern sans-serif fonts.
+- Layout: centered content with consistent spacing.
+- Cards: dark surfaces with subtle borders.
+- Buttons: clear visual states and hover effects.
 
-## 2. Sitemap and wireframes
+## 2. Sitemap and Wireframes
 
 ### Sitemap
 
@@ -40,30 +40,30 @@ The website uses a single-page portfolio structure with the following sections:
 
 The navigation menu allows visitors to move between sections using links.
 
-### Desktop wireframe
+### Desktop Layout
 
 The desktop layout consists of:
-- Header with logo/name, navigation and language selector.
-- Hero section with name, introduction and profile visual.
+- Header with the author's name, navigation and language selector.
+- Hero section with the author's introduction.
 - About and Education sections.
 - Skills section with skill cards.
 - Projects section with project cards.
 - Activities and Future Plans sections.
 - Contact section.
-- Footer with privacy link.
+- Footer with privacy information.
 
-### Mobile wireframe
+### Mobile Layout
 
 The mobile layout uses:
 - Compact header.
 - Collapsible navigation menu.
 - Language selector accessible from the header.
-- Single-column content.
-- Stacked project and skill cards.
-- Buttons large enough for touch interaction.
-- Footer with simplified navigation.
+- Adapted content grids.
+- Stacked cards where necessary.
+- Touch-friendly navigation controls.
+- Simplified footer layout.
 
-## 3. UML diagrams
+## 3. UML Diagrams
 
 Editable Mermaid source files are stored in `docs/diagrams/`.
 
@@ -72,20 +72,18 @@ The diagrams include:
 - `use_case.mmd` — visitor interactions.
 - `component.mmd` — main website components and their relationships.
 
-These diagrams describe the planned design before implementation.
+## 4. Architecture
 
-## 4. Architecture and page structure
+The website uses a frontend-only architecture.
 
-The initial website will use a frontend-only architecture.
-
-Main technologies planned:
+Technologies:
 - HTML for website structure.
 - CSS for styling and responsive layout.
-- JavaScript for navigation and interactive elements.
+- JavaScript for navigation, language switching and interactive elements.
 
-No backend or database is required for the initial portfolio.
+There is no backend, database or authentication system.
 
-The website is divided into reusable sections and interface components.
+The website is organized into reusable sections and interface components.
 
 ## 5. Navigation
 
@@ -94,12 +92,12 @@ The website uses section-based navigation.
 Visitors can:
 - Navigate to sections using the header menu.
 - Return to the Home section.
-- Open the GitHub profile through the Contact section.
-- Access the Privacy section from the footer.
+- Open external project and GitHub links.
+- Access privacy information through the footer.
 
-Navigation should work on both desktop and mobile devices.
+Navigation is designed to work on desktop and mobile devices.
 
-## 6. Language switching
+## 6. Language Switching
 
 The website supports:
 - Kazakh (KK)
@@ -108,53 +106,46 @@ The website supports:
 
 A language selector is available in the header.
 
-All navigation labels, headings, descriptions and interface messages must be translated.
-
-JavaScript will manage language switching using a centralized translation object.
-
-The selected language may be saved in localStorage so that it remains selected after refreshing the page.
+JavaScript manages translations through a centralized translation object. The selected language is saved in localStorage so that the preference can persist after a page reload.
 
 ## 7. Storage
 
-The initial website does not require a server database.
+The website does not require a server database.
 
-The following approach will be used:
-- Website content will be stored in the project source files.
-- Translation text will be stored in JavaScript.
-- The selected language may be stored in localStorage.
-- No sensitive personal information will be stored locally or remotely.
+- Website content is stored in the project source files.
+- Translation text is stored in JavaScript.
+- The selected language preference is stored in the browser using localStorage.
+- No authentication credentials or sensitive data are required.
 
-## 8. Design decisions and trade-offs
+## 8. Design Decisions and Trade-offs
 
 | Decision | Reason | Trade-off |
 |---|---|---|
 | Single-page layout | Simple navigation and presentation | Longer page scrolling |
-| Light visual theme | Readability and clean appearance | Less visual variety |
-| Three languages | Accessibility for different visitors | More translation work |
+| Dark navy and cyan theme | Consistent modern visual identity | Requires careful contrast management |
+| Three languages | Supports visitors with different language preferences | More translation work |
 | Frontend-only architecture | Simple deployment and maintenance | No dynamic backend features |
 | Reusable cards and sections | Consistent visual design | Requires initial component planning |
 | localStorage for language | Remembers visitor preference | Preference is stored only in the browser |
 
-## 9. Reused components
+## 9. Reusable Components
 
-The following reusable components are planned:
+The website includes:
+- Header with navigation and language selector.
+- Mobile navigation menu.
+- Section headings.
+- Skill cards.
+- Project cards.
+- Language selector.
+- Footer with contact and privacy links.
 
-- Header: logo, navigation and language selector.
-- Navigation menu: links to website sections.
-- Section heading: consistent section titles.
-- Skill card: displays a technical skill.
-- Project card: displays project information and links.
-- Language selector: changes the interface language.
-- Footer: contact links and privacy navigation.
-- Mobile menu: navigation for smaller screens.
+## 10. Design Validation
 
-## 10. Design validation
-
-The design will be evaluated using the following criteria:
+The design is evaluated using the following criteria:
 
 - All required sections are present.
 - Navigation links lead to the correct sections.
-- Language switching updates all visible interface text.
+- Language switching updates visible interface text.
 - Desktop and mobile layouts remain readable.
-- No horizontal scrolling appears on a 375px-wide screen.
-- Reusable components have a consistent appearance.
+- No horizontal scrolling appears at a 375px viewport width.
+- Cards and sections use consistent visual styling.
