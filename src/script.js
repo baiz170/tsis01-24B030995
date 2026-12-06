@@ -1,3 +1,4 @@
+
 const translations = {
     en: {
         skipLink: "Skip to content",
@@ -15,7 +16,7 @@ const translations = {
         navContact: "Contact",
 
         heroEyebrow: "WELCOME TO MY PORTFOLIO",
-        heroTitle: 'Hi, I\'m <span>Mukhammad Baizakov</span>',
+        heroTitle: "Hi, I'm Mukhammad Baizakov",
         heroSubtitle: "Computer Science Student & Aspiring Developer",
         heroDescription: "I am a KBTU student interested in software development, programming and building useful digital products.",
         heroButton: "Explore my work",
@@ -116,7 +117,7 @@ const translations = {
         navContact: "Контакты",
 
         heroEyebrow: "ДОБРО ПОЖАЛОВАТЬ В МОЁ ПОРТФОЛИО",
-        heroTitle: 'Привет, я <span>Мухаммад Байзаков</span>',
+        heroTitle: "Привет, я Мухаммад Байзаков",
         heroSubtitle: "Студент IT-направления и начинающий разработчик",
         heroDescription: "Я учусь в КБТУ, интересуюсь разработкой программного обеспечения, программированием и созданием полезных цифровых продуктов.",
         heroButton: "Мои работы",
@@ -217,7 +218,7 @@ const translations = {
         navContact: "Байланыс",
 
         heroEyebrow: "МЕНІҢ ПОРТФОЛИОМА ҚОШ КЕЛДІҢІЗ",
-        heroTitle: 'Сәлем, мен <span>Мұхаммад Байзаков</span>',
+        heroTitle: "Сәлем, мен Мұхаммад Байзаков",
         heroSubtitle: "IT студенті және болашақ әзірлеуші",
         heroDescription: "Мен ҚБТУ-да оқимын. Бағдарламалық жасақтама әзірлеуге, бағдарламалауға және пайдалы цифрлық өнімдер жасауға қызығамын.",
         heroButton: "Жобаларымды көру",
@@ -315,17 +316,36 @@ function setLanguage(language) {
     }
 
     document.querySelectorAll("[data-i18n]").forEach(element => {
-        const value = selectedTranslations[element.dataset.i18n];
+        const key = element.dataset.i18n;
+        const value = selectedTranslations[key];
 
-        if (value) {
-            element.innerHTML = value;
+        if (value === undefined) {
+            return;
+        }
+
+        if (key === "heroTitle") {
+            const name = {
+                en: "Mukhammad Baizakov",
+                ru: "Мухаммад Байзаков",
+                kk: "Мұхаммад Байзаков"
+            }[language];
+
+            element.textContent = value.replace(name, "").trim();
+
+            const nameElement = document.createElement("span");
+            nameElement.textContent = name;
+
+            element.appendChild(document.createTextNode(" "));
+            element.appendChild(nameElement);
+        } else {
+            element.textContent = value;
         }
     });
 
     document.querySelectorAll("[data-i18n-aria]").forEach(element => {
         const value = selectedTranslations[element.dataset.i18nAria];
 
-        if (value) {
+        if (value !== undefined) {
             element.setAttribute("aria-label", value);
         }
     });
@@ -341,7 +361,7 @@ function setLanguage(language) {
     try {
         localStorage.setItem(STORAGE_KEY, language);
     } catch (error) {
-        /* Storage may be unavailable (private mode); the switch still works. */
+        /* Storage may be unavailable; language switching still works. */
     }
 }
 
@@ -456,6 +476,7 @@ if (!reduceMotion) {
             card.style.setProperty("--mx", (event.clientX - rect.left) + "px");
             card.style.setProperty("--my", (event.clientY - rect.top) + "px");
         });
+
         card.addEventListener("pointerleave", () => {
             card.style.removeProperty("--mx");
             card.style.removeProperty("--my");
