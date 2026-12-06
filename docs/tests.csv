@@ -10,5 +10,5 @@ T08;AC-06;functional;Open the Contact section;Professional contact links are dis
 T09;;navigation;Scroll through the page;All sections are accessible;Scrolling works;PASS;06.12.2026;;
 T10;;navigation;Click the GitHub profile link;GitHub profile opens;GitHub profile opened successfully;PASS;06.12.2026;;
 T11;;responsive;Open the website at 375px viewport width;No horizontal scrolling and content fits the screen;Mobile layout works correctly at 375px;PASS;06.12.2026;;
-T12;;usability;Ask another person to navigate the website;Another person can navigate the website;Not tested yet;;;;
+T12;;usability;Ask another person to navigate the website;Another person can navigate the website;Another person independently found Education, Projects, language switching and Contact;PASS;06.12.2026;;
 T13;;functional;Select Russian language and reload the page;The selected language remains Russian after reload;The selected language remained Russian after reloading;PASS;06.12.2026;;
