@@ -2,19 +2,18 @@
 
 ## 1. Testing Strategy
 
-The portfolio website was tested manually in a local browser environment.
+The portfolio website was tested manually in Safari on macOS using a local Python HTTP server.
 
-The initial testing focused on:
-- Opening the website and checking the homepage.
+Testing covered:
+- Homepage content and personal introduction.
+- English, Russian and Kazakh language switching.
 - Navigation between website sections.
-- Language switching (English, Russian and Kazakh).
-- Mobile navigation menu functionality.
-- Page scrolling and content visibility.
-
-Additional tests are planned for:
+- Education, Projects and Contact sections.
+- GitHub profile link.
 - Responsive layout at a 375px viewport width.
-- External GitHub link navigation.
-- Independent usability testing with another person.
+- Language preference persistence after page reload.
+
+An additional independent usability test with another person is still pending.
 
 ## 2. Test Environment
 
@@ -26,36 +25,42 @@ Additional tests are planned for:
 
 ## 3. Testing Results
 
-The initial manual checks confirmed that:
-- The website opens successfully.
-- English, Russian and Kazakh language switching works.
-- The mobile navigation menu opens and closes.
-- The Education and Projects sections are accessible.
-- Page scrolling works.
+Thirteen test cases are documented in `tests.csv`.
 
-Detailed test cases and their results are documented in `tests.csv`.
+T01–T11 and T13 passed during manual testing.
 
-Tests that have not yet been performed are left without a PASS or FAIL result.
+The verified functionality includes:
+- Homepage and author introduction display correctly.
+- English, Russian and Kazakh translations work.
+- Language switching updates the website content.
+- The selected language remains saved after reloading the page.
+- Education, Projects and Contact sections are accessible.
+- Navigation and page scrolling work.
+- The GitHub profile link opens successfully.
+- The mobile layout works at a 375px viewport width.
+
+T12, the independent usability test, has not yet been performed and remains pending.
 
 ## 4. Security and Privacy Checks
 
 The website does not require user registration or collect passwords.
 
 The following measures were considered:
-- No passwords, API keys or private credentials are included.
+- No passwords, API keys or private credentials are included in the source code.
 - Personal contact information is not published.
-- External links are checked before publication.
+- The public GitHub profile is used as the primary contact method.
 - Only appropriate public educational and project information is displayed.
 - The website does not intentionally collect sensitive user data.
+- Translated text is inserted using safe DOM text operations rather than HTML string insertion.
 
 ## 5. Known Limitations
 
-- The website currently runs in a local development environment.
-- Deployment and HTTPS verification are pending.
-- Responsive layout at a 375px viewport width has not yet been independently verified.
+- The website has been tested locally but deployment is pending.
+- HTTPS verification on the hosted website has not yet been performed.
 - Cross-browser testing has not been completed.
-- Independent user testing has not been completed.
+- Independent usability testing with another person is pending.
+- Responsive testing has been confirmed at 375px, but additional viewport sizes have not been fully verified.
 
 ## 6. Conclusion
 
-The initial manual testing indicates that the main website functionality works as expected in Safari on macOS. Further testing is required before deployment, particularly responsive layout verification, external link checking and independent usability testing.
+Manual testing confirmed that the main website functionality works in Safari on macOS. All performed test cases passed. Further testing is required before final submission, especially independent usability testing, additional responsive checks and verification of the deployed HTTPS version.
