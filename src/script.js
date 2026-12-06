@@ -304,6 +304,15 @@ const translations = {
     }
 };
 
+/* ---------- Browser feature detection ---------- */
+const supportsMatchMedia = typeof window.matchMedia === "function";
+const supportsIntersectionObserver = "IntersectionObserver" in window;
+
+function prefersReducedMotion() {
+    return supportsMatchMedia &&
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
 /* ---------- Language switching ---------- */
 const STORAGE_KEY = "portfolio-language";
 const languageButtons = document.querySelectorAll(".lang-btn");
@@ -324,18 +333,17 @@ function setLanguage(language) {
         }
 
         if (key === "heroTitle") {
-            const name = {
+            const names = {
                 en: "Mukhammad Baizakov",
                 ru: "Мухаммад Байзаков",
                 kk: "Мұхаммад Байзаков"
-            }[language];
+            };
 
-            element.textContent = value.replace(name, "").trim();
-
+            const name = names[language];
             const nameElement = document.createElement("span");
-            nameElement.textContent = name;
 
-            element.appendChild(document.createTextNode(" "));
+            nameElement.textContent = name;
+            element.textContent = value.replace(name, "").trim() + " ";
             element.appendChild(nameElement);
         } else {
             element.textContent = value;
@@ -352,6 +360,7 @@ function setLanguage(language) {
 
     languageButtons.forEach(button => {
         const isActive = button.dataset.lang === language;
+
         button.classList.toggle("active", isActive);
         button.setAttribute("aria-pressed", String(isActive));
     });
@@ -361,120 +370,175 @@ function setLanguage(language) {
     try {
         localStorage.setItem(STORAGE_KEY, language);
     } catch (error) {
-        /* Storage may be unavailable; language switching still works. */
+        // Language switching remains available if storage is disabled.
     }
 }
 
 languageButtons.forEach(button => {
-    button.addEventListener("click", () => setLanguage(button.dataset.lang));
+    button.addEventListener("click", () => {
+        setLanguage(button.dataset.lang);
+    });
 });
 
-let savedLanguage = "en";
-
-try {
-    savedLanguage = localStorage.getItem(STORAGE_KEY) || "en";
-} catch (error) {
-    savedLanguage = "en";
+function getSavedLanguage() {
+    try {
+        const savedLanguage = localStorage.getItem(STORAGE_KEY);
+        return translations[savedLanguage] ? savedLanguage : "en";
+    } catch (error) {
+        return "en";
+    }
 }
 
-setLanguage(translations[savedLanguage] ? savedLanguage : "en");
+setLanguage(getSavedLanguage());
 
 /* ---------- Mobile menu ---------- */
 const menuToggle = document.getElementById("menu-toggle");
 const nav = document.getElementById("nav");
 
 function setMenu(open) {
+    if (!menuToggle || !nav) {
+        return;
+    }
+
     nav.classList.toggle("open", open);
     menuToggle.setAttribute("aria-expanded", String(open));
 }
 
-menuToggle.addEventListener("click", () => {
-    setMenu(!nav.classList.contains("open"));
-});
+if (menuToggle && nav) {
+    menuToggle.addEventListener("click", () => {
+        setMenu(!nav.classList.contains("open"));
+    });
 
-nav.querySelectorAll("a").forEach(link => {
-    link.addEventListener("click", () => setMenu(false));
-});
+    nav.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => setMenu(false));
+    });
 
-document.addEventListener("keydown", event => {
-    if (event.key === "Escape" && nav.classList.contains("open")) {
-        setMenu(false);
-        menuToggle.focus();
-    }
-});
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape" && nav.classList.contains("open")) {
+            setMenu(false);
+            menuToggle.focus();
+        }
+    });
 
-document.addEventListener("click", event => {
-    if (nav.classList.contains("open") && !event.target.closest("#header")) {
-        setMenu(false);
-    }
-});
+    document.addEventListener("click", event => {
+        if (
+            nav.classList.contains("open") &&
+            !event.target.closest("#header")
+        ) {
+            setMenu(false);
+        }
+    });
+}
 
-window.matchMedia("(min-width: 1121px)").addEventListener("change", event => {
-    if (event.matches) {
-        setMenu(false);
-    }
-});
+if (supportsMatchMedia) {
+    window.matchMedia("(min-width: 1121px)").addEventListener("change", event => {
+        if (event.matches) {
+            setMenu(false);
+        }
+    });
+}
 
 /* ---------- Active navigation link ---------- */
-const navLinks = nav.querySelectorAll("a");
+const navLinks = nav ? nav.querySelectorAll("a") : [];
 const sections = document.querySelectorAll("main section[id]");
 
 function setActiveLink(id) {
     navLinks.forEach(link => {
-        link.classList.toggle("active", link.getAttribute("href") === "#" + id);
+        link.classList.toggle(
+            "active",
+            link.getAttribute("href") === "#" + id
+        );
     });
 }
 
-if ("IntersectionObserver" in window) {
+if (supportsIntersectionObserver && sections.length > 0) {
     const sectionObserver = new IntersectionObserver(entries => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 setActiveLink(entry.target.id);
             }
         });
-    }, { rootMargin: "-45% 0px -50% 0px" });
+    }, {
+        rootMargin: "-45% 0px -50% 0px"
+    });
 
-    sections.forEach(section => sectionObserver.observe(section));
+    sections.forEach(section => {
+        sectionObserver.observe(section);
+    });
 }
 
 /* ---------- Scroll reveal ---------- */
 const revealItems = document.querySelectorAll("[data-reveal]");
-const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-if ("IntersectionObserver" in window && !reduceMotion) {
+if (supportsIntersectionObserver && !prefersReducedMotion()) {
     const revealObserver = new IntersectionObserver((entries, observer) => {
         entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add("is-visible");
-                observer.unobserve(entry.target);
+            if (!entry.isIntersecting) {
+                return;
             }
-        });
-    }, { threshold: 0.12 });
 
-    revealItems.forEach(item => revealObserver.observe(item));
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+        });
+    }, {
+        threshold: 0.12
+    });
+
+    revealItems.forEach(item => {
+        revealObserver.observe(item);
+    });
 } else {
-    revealItems.forEach(item => item.classList.add("is-visible"));
+    revealItems.forEach(item => {
+        item.classList.add("is-visible");
+    });
 }
 
-/* ---------- Header state, scroll progress, card spotlight ---------- */
+/* ---------- Header state and scroll progress ---------- */
 const siteHeader = document.getElementById("header");
 const progressBar = document.getElementById("progress");
 
 function onScroll() {
-    const max = document.documentElement.scrollHeight - window.innerHeight;
-    siteHeader.classList.toggle("scrolled", window.scrollY > 8);
-    progressBar.style.transform = "scaleX(" + (max > 0 ? window.scrollY / max : 0) + ")";
+    if (siteHeader) {
+        siteHeader.classList.toggle("scrolled", window.scrollY > 8);
+    }
+
+    if (progressBar) {
+        const maxScroll =
+            document.documentElement.scrollHeight - window.innerHeight;
+
+        const progress = maxScroll > 0
+            ? Math.min(window.scrollY / maxScroll, 1)
+            : 0;
+
+        progressBar.style.transform = "scaleX(" + progress + ")";
+    }
 }
 
-window.addEventListener("scroll", onScroll, { passive: true });
+window.addEventListener("scroll", onScroll, {
+    passive: true
+});
+
 onScroll();
 
-if (!reduceMotion) {
-    document.querySelectorAll(".panel, .timeline-card, .subject-card, .skill-card, .project-card, .activity-card").forEach(card => {
+/* ---------- Card spotlight ---------- */
+if (!prefersReducedMotion()) {
+    const cards = document.querySelectorAll(
+        ".panel, .timeline-card, .subject-card, .skill-card, .project-card, .activity-card"
+    );
+
+    cards.forEach(card => {
         card.addEventListener("pointermove", event => {
             const rect = card.getBoundingClientRect();
-            card.style.setProperty("--mx", (event.clientX - rect.left) + "px");
-            card.style.setProperty("--my", (event.clientY - rect.top) + "px");
+
+            card.style.setProperty(
+                "--mx",
+                event.clientX - rect.left + "px"
+            );
+
+            card.style.setProperty(
+                "--my",
+                event.clientY - rect.top + "px"
+            );
         });
 
         card.addEventListener("pointerleave", () => {
