@@ -1,1 +1,13 @@
-test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+test_id;ac_id;category;steps;expected;actual;result;date;evidence;fix
+T01;AC-03;functional;Open the website homepage;Author introduction is visible;Homepage and author introduction are visible;PASS;06.12.2026;;
+T02;AC-01;functional;Select Russian language;Content appears in Russian;Russian translation works;PASS;06.12.2026;;
+T03;AC-01;functional;Select Kazakh language;Content appears in Kazakh;Kazakh translation works;PASS;06.12.2026;;
+T04;AC-01;functional;Select English language;Content appears in English;English translation works;PASS;06.12.2026;;
+T05;AC-02;functional;Select another language from the navigation menu;Page content changes to the selected language;Language switching works;PASS;06.12.2026;;
+T06;AC-04;navigation;Open the Education section;Education and academic subjects are presented;Education section works;PASS;06.12.2026;;
+T07;AC-05;functional;Open the Projects section;Project descriptions and technologies are visible;Projects section works;PASS;06.12.2026;;
+T08;AC-06;functional;Open the Contact section;Professional contact links are displayed;Contact section works;PASS;06.12.2026;;
+T09;;navigation;Scroll through the page;All sections are accessible;Scrolling works;PASS;06.12.2026;;
+T10;;navigation;Click the GitHub profile link;GitHub profile opens;GitHub profile opened successfully;PASS;06.12.2026;;
+T11;;responsive;Open the website at 375px viewport width;No horizontal scrolling and content fits the screen;Mobile layout works correctly at 375px;PASS;06.12.2026;;
+T12;;usability;Ask another person to navigate the website;Another person can navigate the website;Not tested yet;;;;

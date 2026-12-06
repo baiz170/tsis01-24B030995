@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Mukhammad Baizakov, Computer Science student at KBTU.">
+    <meta name="author" content="Mukhammad Baizakov">
+    <meta name="theme-color" content="#070d1a">
+    <title>Mukhammad Baizakov | Developer Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+    <a class="skip-link" href="#main" data-i18n="skipLink">Skip to content</a>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#home" class="logo" aria-label="Mukhammad Baizakov">MB<span>.</span></a>
+
+            <nav class="nav" id="nav" aria-label="Main">
+                <a href="#home" data-i18n="navHome">Home</a>
+                <a href="#about" data-i18n="navAbout">About</a>
+                <a href="#education" data-i18n="navEducation">Education</a>
+                <a href="#subjects" data-i18n="navSubjects">Subjects</a>
+                <a href="#skills" data-i18n="navSkills">Skills</a>
+                <a href="#projects" data-i18n="navProjects">Projects</a>
+                <a href="#activities" data-i18n="navActivities">Activities</a>
+                <a href="#future" data-i18n="navFuture">Future Plans</a>
+                <a href="#contact" data-i18n="navContact">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="language-switcher" role="group" aria-label="Language" data-i18n-aria="langLabel">
+                    <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+                    <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+                    <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false">KZ</button>
+                </div>
+
+                <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" data-i18n-aria="menuLabel" aria-expanded="false" aria-controls="nav">
+                    <span class="menu-toggle-bar"></span>
+                    <span class="menu-toggle-bar"></span>
+                    <span class="menu-toggle-bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero" id="home">
+            <div class="hero-bg" aria-hidden="true">
+                <span class="orb orb-a"></span>
+                <span class="orb orb-b"></span>
+            </div>
+
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="eyebrow" data-i18n="heroEyebrow">WELCOME TO MY PORTFOLIO</p>
+                    <h1 data-i18n="heroTitle">Hi, I'm <span>Mukhammad Baizakov</span></h1>
+                    <h2 data-i18n="heroSubtitle">Computer Science Student & Aspiring Developer</h2>
+                    <p class="hero-description" data-i18n="heroDescription">
+                        I am a KBTU student interested in software development,
+                        programming and building useful digital products.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary" data-i18n="heroButton">Explore my work</a>
+                        <a href="#contact" class="btn btn-secondary" data-i18n="heroContact">Contact me</a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="https://github.com/baiz170" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    </div>
+                </div>
+
+                <div class="hero-decoration" aria-hidden="true">
+                    <div class="profile-card">
+                        <div class="profile-card-bar">
+                            <span></span><span></span><span></span>
+                            <code>&lt;/&gt;</code>
+                        </div>
+                        <dl class="profile-card-body">
+                            <div>
+                                <dt data-i18n="profileUniversity">University</dt>
+                                <dd>KBTU</dd>
+                            </div>
+                            <div>
+                                <dt data-i18n="profileProgram">Program</dt>
+                                <dd data-i18n="educationKBTU">Informatics and Software Engineering</dd>
+                            </div>
+                            <div>
+                                <dt data-i18n="profileLocation">Based in</dt>
+                                <dd data-i18n="locationValue">Almaty, Kazakhstan</dd>
+                            </div>
+                            <div>
+                                <dt data-i18n="profileFocus">Focus</dt>
+                                <dd data-i18n="focusValue">Software development</dd>
+                            </div>
+                        </dl>
+                        <p class="profile-card-tagline" data-i18n="heroTagline">Build. Learn. Improve.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow" data-i18n="aboutEyebrow">GET TO KNOW ME</p>
+                    <h2 data-i18n="aboutTitle">About Me</h2>
+                </div>
+
+                <div class="panel panel-accent" data-reveal>
+                    <h3 data-i18n="aboutSubtitle">A student with an interest in technology</h3>
+                    <p data-i18n="aboutText">
+                        My name is Mukhammad Baizakov. I study Informatics and Software
+                        Engineering at Kazakhstan-British Technical University (KBTU).
+                        I enjoy learning programming, exploring new technologies and
+                        developing projects that help me improve my practical skills.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="education">
+            <div class="container">
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow" data-i18n="educationEyebrow">MY BACKGROUND</p>
+                    <h2 data-i18n="educationTitle">Education</h2>
+                </div>
+
+                <div class="timeline" data-reveal>
+                    <article class="timeline-item">
+                        <span class="timeline-dot" aria-hidden="true"></span>
+                        <div class="timeline-card">
+                            <span class="timeline-date" data-i18n="timelineUniversity">University</span>
+                            <h3>Kazakhstan-British Technical University</h3>
+                            <p data-i18n="educationKBTU">Informatics and Software Engineering</p>
+                            <span class="timeline-location" data-i18n="locationValue">Almaty, Kazakhstan</span>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item">
+                        <span class="timeline-dot" aria-hidden="true"></span>
+                        <div class="timeline-card">
+                            <span class="timeline-date" data-i18n="timelineSchool">School</span>
+                            <h3>Bobek Gymnasium</h3>
+                            <p data-i18n="educationSchool">Secondary education</p>
+                            <span class="timeline-location" data-i18n="locationValue">Almaty, Kazakhstan</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="subjects">
+            <div class="container">
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow" data-i18n="subjectsEyebrow">ACADEMIC BACKGROUND</p>
+                    <h2 data-i18n="subjectsTitle">Subjects I've Studied</h2>
+                    <p class="section-lead" data-i18n="subjectsDescription">
+                        Courses and disciplines I have studied during my education at KBTU.
+                    </p>
+                </div>
+
+                <ul class="subjects-grid" data-reveal>
+                    <li class="subject-card"><h3 data-i18n="subject1">Linear Algebra</h3></li>
+                    <li class="subject-card"><h3 data-i18n="subject2">Calculus I</h3></li>
+                    <li class="subject-card"><h3 data-i18n="subject3">Calculus II</h3></li>
+                    <li class="subject-card"><h3 data-i18n="subject4">Programming Principles I</h3></li>
+                    <li class="subject-card"><h3 data-i18n="subject5">Programming Principles II</h3></li>
+                    <li class="subject-card"><h3 data-i18n="subject6">Algorithms and Data Structures</h3></li>
+                    <li class="subject-card"><h3 data-i18n="subject7">Database Systems</h3></li>
+                    <li class="subject-card"><h3 data-i18n="subject8">Unreal Engine 2</h3></li>
+                    <li class="subject-card"><h3 data-i18n="subject9">Operating Systems</h3></li>
+                    <li class="subject-card"><h3 data-i18n="subject10">Web Development</h3></li>
+                    <li class="subject-card"><h3 data-i18n="subject11">Physics</h3></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="skills">
+            <div class="container">
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow" data-i18n="skillsEyebrow">WHAT I WORK WITH</p>
+                    <h2 data-i18n="skillsTitle">Skills & Technologies</h2>
+                </div>
+
+                <ul class="skills-grid" data-reveal>
+                    <li class="skill-card">
+                        <span class="skill-badge" aria-hidden="true">Py</span>
+                        <div><h3>Python</h3><p data-i18n="skillPython">Programming</p></div>
+                    </li>
+                    <li class="skill-card">
+                        <span class="skill-badge" aria-hidden="true">C++</span>
+                        <div><h3>C++</h3><p data-i18n="skillCpp">Programming</p></div>
+                    </li>
+                    <li class="skill-card">
+                        <span class="skill-badge" aria-hidden="true">&lt;/&gt;</span>
+                        <div><h3>HTML & CSS</h3><p data-i18n="skillWeb">Web development</p></div>
+                    </li>
+                    <li class="skill-card">
+                        <span class="skill-badge" aria-hidden="true">JS</span>
+                        <div><h3>JavaScript</h3><p data-i18n="skillJs">Web development</p></div>
+                    </li>
+                    <li class="skill-card">
+                        <span class="skill-badge" aria-hidden="true">Jv</span>
+                        <div><h3>Java</h3><p data-i18n="skillJava">Self-study</p></div>
+                    </li>
+                    <li class="skill-card">
+                        <span class="skill-badge" aria-hidden="true">Git</span>
+                        <div><h3>Git & GitHub</h3><p data-i18n="skillGit">Version control</p></div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow" data-i18n="projectsEyebrow">THINGS I HAVE BUILT</p>
+                    <h2 data-i18n="projectsTitle">Selected Projects</h2>
+                </div>
+
+                <div class="projects-grid" data-reveal>
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-index"><span data-i18n="projectLabel">Project</span> 01</span>
+                            <span class="project-icon" aria-hidden="true">🏎️</span>
+                        </div>
+                        <h3>Unity Formula Championship</h3>
+                        <p data-i18n="projectUnity">
+                            A racing game project developed in Unity, featuring car control,
+                            AI drivers, racing systems and tire management.
+                        </p>
+                        <ul class="project-tags">
+                            <li>Unity</li><li>C#</li><li>Game Development</li>
+                        </ul>
+                        <span class="project-status status-progress" data-i18n="statusInProgress">In progress</span>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-index"><span data-i18n="projectLabel">Project</span> 02</span>
+                            <span class="project-icon" aria-hidden="true">🎓</span>
+                        </div>
+                        <h3>Smart Campus Room Checker</h3>
+                        <p data-i18n="projectCampus">
+                            A web application concept that helps students check classroom
+                            availability on campus.
+                        </p>
+                        <ul class="project-tags">
+                            <li>React</li><li>TypeScript</li><li>Web</li>
+                        </ul>
+                        <span class="project-status status-done" data-i18n="statusCompleted">Completed</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="activities">
+            <div class="container">
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow" data-i18n="activitiesEyebrow">BEYOND THE CLASSROOM</p>
+                    <h2 data-i18n="activitiesTitle">Activities & Interests</h2>
+                </div>
+
+                <div class="activities-grid" data-reveal>
+                    <article class="activity-card">
+                        <span class="activity-icon" aria-hidden="true">⚽</span>
+                        <h3 data-i18n="activitySports">Team Sports</h3>
+                        <p data-i18n="activitySportsText">Football, basketball and volleyball.</p>
+                    </article>
+                    <article class="activity-card">
+                        <span class="activity-icon" aria-hidden="true">💻</span>
+                        <h3 data-i18n="activityTech">Technology</h3>
+                        <p data-i18n="activityTechText">Exploring programming and new technologies.</p>
+                    </article>
+                    <article class="activity-card">
+                        <span class="activity-icon" aria-hidden="true">🏁</span>
+                        <h3 data-i18n="activityMotorsport">Motorsport</h3>
+                        <p data-i18n="activityMotorsportText">Following Formula 1 and racing games.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="future">
+            <div class="container">
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow" data-i18n="futureEyebrow">WHAT'S NEXT</p>
+                    <h2 data-i18n="futureTitle">Future Plans</h2>
+                </div>
+
+                <div class="panel panel-accent" data-reveal>
+                    <p class="future-text" data-i18n="futureText">
+                        I want to strengthen my programming fundamentals, improve my
+                        backend development skills, work on real-world projects and
+                        continue growing as a software developer.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="contact-panel" data-reveal>
+                    <p class="eyebrow" data-i18n="contactEyebrow">LET'S CONNECT</p>
+                    <h2 data-i18n="contactTitle">Have a project or an idea?</h2>
+                    <p class="contact-text" data-i18n="contactText">Feel free to visit my GitHub profile and explore my work.</p>
+                    <a class="btn btn-primary" href="https://github.com/baiz170" target="_blank" rel="noopener noreferrer">
+                        <span data-i18n="contactButton">GitHub Profile</span>&nbsp;↗
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="privacy">
+            <div class="container">
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow" data-i18n="privacyEyebrow">YOUR PRIVACY MATTERS</p>
+                    <h2 data-i18n="privacyTitle">Privacy</h2>
+                </div>
+
+                <div class="panel" data-reveal>
+                    <h3 data-i18n="privacySubtitle">How this portfolio handles information</h3>
+                    <p data-i18n="privacyText">
+                        This website is a personal portfolio created for educational
+                        and professional purposes. It does not request or store
+                        sensitive personal information. The language preference may
+                        be saved locally in your browser. External links, such as
+                        GitHub, are governed by their own privacy policies.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a href="#home" class="logo" aria-label="Mukhammad Baizakov">MB<span>.</span></a>
+            <p>© 2026 Mukhammad Baizakov. <span data-i18n="footerRights">All rights reserved.</span></p>
+            <a href="#privacy" data-i18n="footerPrivacy">Privacy</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
